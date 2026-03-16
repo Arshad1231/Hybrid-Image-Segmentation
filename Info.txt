@@ -1,0 +1,7 @@
+Without normalization -> 14%
+with normalization -> 40%
+
+version 2 
+# ISIC 2018 Skin Lesion Segmentation
+# Attention U-Net + ResNet50 Encoder
+# GPU Optimized - Adjustable Epochs
